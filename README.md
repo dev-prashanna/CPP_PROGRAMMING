@@ -38,3 +38,16 @@ Enter number of elements: 5
 Enter 5 numbers: 9 2 7 1 5
 Sorted: 1 2 5 7 9
 ```
+
+## Daily C++ practice: November 18–December 10, 2026
+
+Each program below is a standalone C++17 example. Compile and run any one:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_equals_k.cpp -o /tmp/cpp_practice
+/tmp/cpp_practice
+```
+
+| Practice date | Program | Topic |
+|---------------|---------|-------|
+| 2026-11-18 | [0687_prefix_sums_subarray_sum_equals_k.cpp](daily_cpp/0687_prefix_sums_subarray_sum_equals_k.cpp) | Prefix sums: subarray sum equals k |

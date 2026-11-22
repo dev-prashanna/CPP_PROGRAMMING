@@ -54,3 +54,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-11-19 | [0688_sliding_window_longest_unique_substring.cpp](daily_cpp/0688_sliding_window_longest_unique_substring.cpp) | Sliding window: longest unique substring |
 | 2026-11-20 | [0689_arrays_product_except_self.cpp](daily_cpp/0689_arrays_product_except_self.cpp) | Arrays: product except self |
 | 2026-11-21 | [0690_intervals_merge_overlaps.cpp](daily_cpp/0690_intervals_merge_overlaps.cpp) | Intervals: merge overlapping ranges |
+| 2026-11-22 | [0691_binary_search_lower_and_upper_bounds.cpp](daily_cpp/0691_binary_search_lower_and_upper_bounds.cpp) | Binary search: lower and upper bounds |

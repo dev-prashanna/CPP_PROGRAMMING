@@ -57,3 +57,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-11-22 | [0691_binary_search_lower_and_upper_bounds.cpp](daily_cpp/0691_binary_search_lower_and_upper_bounds.cpp) | Binary search: lower and upper bounds |
 | 2026-11-23 | [0692_heaps_top_k_frequent_elements.cpp](daily_cpp/0692_heaps_top_k_frequent_elements.cpp) | Heaps: top k frequent elements |
 | 2026-11-24 | [0693_heap_merge_k_sorted_arrays.cpp](daily_cpp/0693_heap_merge_k_sorted_arrays.cpp) | Heaps: merge k sorted arrays |
+| 2026-11-25 | [0694_strings_kmp_pattern_search.cpp](daily_cpp/0694_strings_kmp_pattern_search.cpp) | Strings: KMP pattern matching |

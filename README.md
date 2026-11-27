@@ -59,3 +59,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-11-24 | [0693_heap_merge_k_sorted_arrays.cpp](daily_cpp/0693_heap_merge_k_sorted_arrays.cpp) | Heaps: merge k sorted arrays |
 | 2026-11-25 | [0694_strings_kmp_pattern_search.cpp](daily_cpp/0694_strings_kmp_pattern_search.cpp) | Strings: KMP pattern matching |
 | 2026-11-26 | [0695_strings_longest_palindromic_substring.cpp](daily_cpp/0695_strings_longest_palindromic_substring.cpp) | Strings: longest palindromic substring |
+| 2026-11-27 | [0696_dynamic_programming_longest_common_subsequence.cpp](daily_cpp/0696_dynamic_programming_longest_common_subsequence.cpp) | Dynamic programming: longest common subsequence |

@@ -63,3 +63,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-11-28 | [0697_dynamic_programming_edit_distance.cpp](daily_cpp/0697_dynamic_programming_edit_distance.cpp) | Dynamic programming: edit distance |
 | 2026-11-29 | [0698_dynamic_programming_zero_one_knapsack.cpp](daily_cpp/0698_dynamic_programming_zero_one_knapsack.cpp) | Dynamic programming: 0/1 knapsack |
 | 2026-11-30 | [0699_dynamic_programming_matrix_chain_multiplication.cpp](daily_cpp/0699_dynamic_programming_matrix_chain_multiplication.cpp) | Dynamic programming: matrix chain multiplication |
+| 2026-12-01 | [0700_graphs_dijkstra_shortest_paths.cpp](daily_cpp/0700_graphs_dijkstra_shortest_paths.cpp) | Graphs: Dijkstra shortest paths |

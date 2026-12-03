@@ -65,3 +65,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-11-30 | [0699_dynamic_programming_matrix_chain_multiplication.cpp](daily_cpp/0699_dynamic_programming_matrix_chain_multiplication.cpp) | Dynamic programming: matrix chain multiplication |
 | 2026-12-01 | [0700_graphs_dijkstra_shortest_paths.cpp](daily_cpp/0700_graphs_dijkstra_shortest_paths.cpp) | Graphs: Dijkstra shortest paths |
 | 2026-12-02 | [0701_graphs_topological_sort.cpp](daily_cpp/0701_graphs_topological_sort.cpp) | Graphs: topological sorting |
+| 2026-12-03 | [0702_graphs_disjoint_set_union.cpp](daily_cpp/0702_graphs_disjoint_set_union.cpp) | Graphs: disjoint set union |

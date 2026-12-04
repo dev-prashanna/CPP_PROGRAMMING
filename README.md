@@ -66,3 +66,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-12-01 | [0700_graphs_dijkstra_shortest_paths.cpp](daily_cpp/0700_graphs_dijkstra_shortest_paths.cpp) | Graphs: Dijkstra shortest paths |
 | 2026-12-02 | [0701_graphs_topological_sort.cpp](daily_cpp/0701_graphs_topological_sort.cpp) | Graphs: topological sorting |
 | 2026-12-03 | [0702_graphs_disjoint_set_union.cpp](daily_cpp/0702_graphs_disjoint_set_union.cpp) | Graphs: disjoint set union |
+| 2026-12-04 | [0703_graphs_kruskal_minimum_spanning_forest.cpp](daily_cpp/0703_graphs_kruskal_minimum_spanning_forest.cpp) | Graphs: Kruskal minimum spanning forest |

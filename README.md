@@ -71,3 +71,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic daily_cpp/0687_prefix_sums_subarray_sum_
 | 2026-12-06 | [0705_range_queries_fenwick_tree.cpp](daily_cpp/0705_range_queries_fenwick_tree.cpp) | Range queries: Fenwick tree |
 | 2026-12-07 | [0706_range_queries_segment_tree_minimum.cpp](daily_cpp/0706_range_queries_segment_tree_minimum.cpp) | Range queries: minimum segment tree |
 | 2026-12-08 | [0707_number_theory_modular_exponentiation.cpp](daily_cpp/0707_number_theory_modular_exponentiation.cpp) | Number theory: modular exponentiation |
+| 2026-12-09 | [0708_backtracking_n_queens.cpp](daily_cpp/0708_backtracking_n_queens.cpp) | Backtracking: N-queens |
